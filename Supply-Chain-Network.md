@@ -14,7 +14,7 @@ To comprehend a production network organization; we need to get what a store net
 
 Supply chain network configuration is the most common way of building and demonstrating a production network to all the more likely comprehend the expenses and time related to putting up merchandise for sale to the public with the assets and areas accessible. 
 
-A few inquiries that are usually assessed as a piece of this interaction are: 
+# A few inquiries that are usually assessed as a piece of this interaction are: 
 
 How would I plan my store network organization to convey the necessary help at the most reduced conceivable expense? 
 
